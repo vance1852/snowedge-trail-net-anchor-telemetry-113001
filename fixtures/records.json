@@ -1,0 +1,130 @@
+{
+  "edges": {
+    "A": {
+      "span": [
+        0,
+        5
+      ],
+      "anchor": "Z",
+      "tension": [
+        3,
+        4
+      ]
+    },
+    "B": {
+      "span": [
+        5,
+        9
+      ],
+      "anchor": "Z",
+      "tension": [
+        4,
+        5
+      ]
+    },
+    "C": {
+      "span": [
+        9,
+        13
+      ],
+      "anchor": "W",
+      "tension": [
+        2,
+        3
+      ]
+    }
+  },
+  "anchors": {
+    "Z": 10,
+    "W": 6,
+    "Q": 5
+  },
+  "temporary": [
+    {
+      "id": "T",
+      "span": [
+        3,
+        9
+      ],
+      "anchors": [
+        "Z",
+        "Q"
+      ],
+      "tension": [
+        3,
+        4
+      ]
+    }
+  ],
+  "ranges": {
+    "cold-1": [
+      -1,
+      1
+    ]
+  },
+  "events": [
+    {
+      "device": "Z",
+      "kind": "total",
+      "at": 3,
+      "tension": [
+        7,
+        9
+      ],
+      "offsetId": "cold-1"
+    },
+    {
+      "device": "A",
+      "kind": "request-detach",
+      "at": 4
+    },
+    {
+      "device": "T",
+      "kind": "hooked",
+      "anchor": "Z",
+      "span": [
+        3,
+        9
+      ],
+      "at": 5
+    },
+    {
+      "device": "B",
+      "kind": "sample",
+      "tension": [
+        3,
+        4
+      ],
+      "offsetId": "cold-1",
+      "at": 5
+    },
+    {
+      "device": "A",
+      "kind": "detached",
+      "at": 7
+    },
+    {
+      "device": "T",
+      "kind": "hooked",
+      "anchor": "Q",
+      "span": [
+        3,
+        9
+      ],
+      "at": 8
+    }
+  ],
+  "offers": [
+    {
+      "anchor": "Z",
+      "kind": "independent-total",
+      "cost": 2
+    },
+    {
+      "segment": "T",
+      "kind": "observe-hook",
+      "cost": 1
+    }
+  ],
+  "budget": 2
+}
